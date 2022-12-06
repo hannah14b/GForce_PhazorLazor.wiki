@@ -26,4 +26,4 @@ _______________________________________________________________________
 Many Sci-Fi replicas are expensive and be about $200+ with limited customizability... 
 
 The Phazor Lazor is fully customizable: Customizable 3D printed hilt and customizable LED routines.  
-Keep Reading to find out how we created the Phazor Lazor for only $140.18
+Keep Reading to find out how we created the Phazor Lazor for only **$140.18**
